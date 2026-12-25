@@ -1,0 +1,2 @@
+import {projects} from '../../lib/data';import {Reveal} from '../../components/Reveal';
+export default function R(){return <><span className="eyebrow">Portfolio de projets</span><h1 className="ttl">Nos réalisations</h1><div className="grid">{projects.map((p,i)=><Reveal key={p.n} delay={(i%3)*.06}><div className="card"><h3>{p.n}</h3><p>{p.d}</p><span className="tag">{p.t}</span><br/><a className="btn" href={p.url} target="_blank" rel="noopener noreferrer">Voir sur GitHub</a></div></Reveal>)}</div></>}
